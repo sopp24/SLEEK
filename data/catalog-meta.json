@@ -2,16 +2,16 @@
   "schemaVersion": 3,
   "provider": "Pages produits publiques autorisées (Schema.org / Open Graph)",
   "status": "partial",
-  "syncedAt": "2026-12-18T13:58:26.795Z",
+  "syncedAt": "2026-12-19T13:18:02.959Z",
   "productCount": 576,
-  "liveProductCount": 215,
-  "publicProductCount": 215,
+  "liveProductCount": 214,
+  "publicProductCount": 214,
   "curatedProductCount": 16,
-  "staleProductCount": 345,
+  "staleProductCount": 346,
   "sourceCount": 21,
   "attemptedSourceCount": 255,
   "scannedSourceCount": 36,
-  "pagesChecked": 244,
+  "pagesChecked": 425,
   "sources": [
     "A Kind of Guise",
     "Armor Lux",
@@ -242,7 +242,7 @@
       "products": 0,
       "pages": 0,
       "reason": "robots.txt inaccessible ou accès refusé",
-      "checkedAt": "2026-12-15T03:43:54.616Z"
+      "checkedAt": "2026-12-19T13:18:02.959Z"
     },
     {
       "name": "Courir",
@@ -306,7 +306,7 @@
       "products": 2,
       "pages": 19,
       "reason": "",
-      "checkedAt": "2026-12-15T03:43:54.616Z"
+      "checkedAt": "2026-12-19T13:18:02.959Z"
     },
     {
       "name": "La Redoute",
@@ -394,7 +394,7 @@
       "products": 0,
       "pages": 19,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-16T02:59:40.520Z"
+      "checkedAt": "2026-12-19T13:18:02.959Z"
     },
     {
       "name": "Mango Man",
@@ -746,7 +746,7 @@
       "products": 0,
       "pages": 0,
       "reason": "robots.txt inaccessible ou accès refusé",
-      "checkedAt": "2026-12-16T02:59:40.520Z"
+      "checkedAt": "2026-12-19T13:18:02.959Z"
     },
     {
       "name": "AMI Paris",
@@ -1130,7 +1130,7 @@
       "products": 0,
       "pages": 19,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-11T00:17:13.348Z"
+      "checkedAt": "2026-12-19T13:18:02.959Z"
     },
     {
       "name": "Autry",
@@ -1138,7 +1138,7 @@
       "products": 0,
       "pages": 0,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-11T00:17:13.348Z"
+      "checkedAt": "2026-12-19T13:18:02.959Z"
     },
     {
       "name": "VEJA",
@@ -1146,7 +1146,7 @@
       "products": 0,
       "pages": 0,
       "reason": "robots.txt inaccessible ou accès refusé",
-      "checkedAt": "2026-12-11T00:17:13.348Z"
+      "checkedAt": "2026-12-19T13:18:02.959Z"
     },
     {
       "name": "Intimissimi Uomo",
@@ -1154,7 +1154,7 @@
       "products": 0,
       "pages": 0,
       "reason": "robots.txt inaccessible ou accès refusé",
-      "checkedAt": "2026-12-12T00:35:27.259Z"
+      "checkedAt": "2026-12-19T13:18:02.959Z"
     },
     {
       "name": "Sloggi",
@@ -1162,7 +1162,7 @@
       "products": 0,
       "pages": 0,
       "reason": "robots.txt inaccessible ou accès refusé",
-      "checkedAt": "2026-12-12T00:35:27.259Z"
+      "checkedAt": "2026-12-19T13:18:02.959Z"
     },
     {
       "name": "Golden Goose",
@@ -1170,7 +1170,7 @@
       "products": 0,
       "pages": 3,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-11T00:17:13.348Z"
+      "checkedAt": "2026-12-19T13:18:02.959Z"
     },
     {
       "name": "Hanes",
@@ -1178,15 +1178,15 @@
       "products": 0,
       "pages": 0,
       "reason": "robots.txt inaccessible ou accès refusé",
-      "checkedAt": "2026-12-12T00:35:27.259Z"
+      "checkedAt": "2026-12-19T13:18:02.959Z"
     },
     {
       "name": "Jockey",
-      "status": "blocked",
+      "status": "unavailable",
       "products": 0,
       "pages": 0,
-      "reason": "robots.txt inaccessible ou accès refusé",
-      "checkedAt": "2026-12-12T00:35:27.259Z"
+      "reason": "Aucune fiche produit publique exploitable.",
+      "checkedAt": "2026-12-19T13:18:02.959Z"
     },
     {
       "name": "HOM",
@@ -1194,7 +1194,7 @@
       "products": 0,
       "pages": 19,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-12T00:35:27.259Z"
+      "checkedAt": "2026-12-19T13:18:02.959Z"
     },
     {
       "name": "Björn Borg",
@@ -1202,7 +1202,7 @@
       "products": 0,
       "pages": 19,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-12T00:35:27.259Z"
+      "checkedAt": "2026-12-19T13:18:02.959Z"
     },
     {
       "name": "SAXX",
@@ -1210,7 +1210,7 @@
       "products": 0,
       "pages": 19,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-12T00:35:27.259Z"
+      "checkedAt": "2026-12-19T13:18:02.959Z"
     },
     {
       "name": "DIM",
@@ -1218,7 +1218,7 @@
       "products": 0,
       "pages": 19,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-12T00:35:27.259Z"
+      "checkedAt": "2026-12-19T13:18:02.959Z"
     },
     {
       "name": "CDLP",
@@ -1226,7 +1226,7 @@
       "products": 0,
       "pages": 19,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-12T00:35:27.259Z"
+      "checkedAt": "2026-12-19T13:18:02.959Z"
     },
     {
       "name": "Sunspel",
@@ -1234,7 +1234,7 @@
       "products": 0,
       "pages": 19,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-12T00:35:27.259Z"
+      "checkedAt": "2026-12-19T13:18:02.959Z"
     },
     {
       "name": "Pump!",
@@ -1242,7 +1242,7 @@
       "products": 0,
       "pages": 1,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-12T00:35:27.259Z"
+      "checkedAt": "2026-12-19T13:18:02.959Z"
     },
     {
       "name": "Zimmerli",
@@ -1250,7 +1250,7 @@
       "products": 0,
       "pages": 19,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-12T00:35:27.259Z"
+      "checkedAt": "2026-12-19T13:18:02.959Z"
     },
     {
       "name": "Derek Rose",
@@ -1258,7 +1258,7 @@
       "products": 0,
       "pages": 19,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-12T00:35:27.259Z"
+      "checkedAt": "2026-12-19T13:18:02.959Z"
     },
     {
       "name": "Human Made",
@@ -1290,7 +1290,7 @@
       "products": 0,
       "pages": 19,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-12T00:35:27.259Z"
+      "checkedAt": "2026-12-19T13:18:02.959Z"
     },
     {
       "name": "Falke",
@@ -1298,7 +1298,7 @@
       "products": 0,
       "pages": 21,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-12T00:35:27.259Z"
+      "checkedAt": "2026-12-19T13:18:02.959Z"
     },
     {
       "name": "Skims",
@@ -1306,7 +1306,7 @@
       "products": 0,
       "pages": 19,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-12T00:35:27.259Z"
+      "checkedAt": "2026-12-19T13:18:02.959Z"
     },
     {
       "name": "Yohji Yamamoto",
@@ -1642,7 +1642,7 @@
       "products": 4,
       "pages": 19,
       "reason": "",
-      "checkedAt": "2026-12-15T03:43:54.616Z"
+      "checkedAt": "2026-12-19T13:18:02.959Z"
     },
     {
       "name": "FAGUO",
@@ -1686,11 +1686,11 @@
     },
     {
       "name": "Hast",
-      "status": "no-structured-products",
+      "status": "unavailable",
       "products": 0,
-      "pages": 19,
+      "pages": 0,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-15T03:43:54.616Z"
+      "checkedAt": "2026-12-19T13:18:02.959Z"
     },
     {
       "name": "BonneGueule",
@@ -1698,7 +1698,7 @@
       "products": 0,
       "pages": 19,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-15T03:43:54.616Z"
+      "checkedAt": "2026-12-19T13:18:02.959Z"
     },
     {
       "name": "A Day's March",
@@ -1850,7 +1850,7 @@
       "products": 0,
       "pages": 0,
       "reason": "robots.txt inaccessible ou accès refusé",
-      "checkedAt": "2026-12-11T00:17:13.348Z"
+      "checkedAt": "2026-12-19T13:18:02.959Z"
     },
     {
       "name": "Patagonia",
@@ -1858,7 +1858,7 @@
       "products": 0,
       "pages": 1,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-11T00:17:13.348Z"
+      "checkedAt": "2026-12-19T13:18:02.959Z"
     },
     {
       "name": "nanamica",
@@ -1866,7 +1866,7 @@
       "products": 0,
       "pages": 19,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-12T00:35:27.259Z"
+      "checkedAt": "2026-12-19T13:18:02.959Z"
     },
     {
       "name": "Gramicci",
@@ -1874,7 +1874,7 @@
       "products": 0,
       "pages": 19,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-11T00:17:13.348Z"
+      "checkedAt": "2026-12-19T13:18:02.959Z"
     },
     {
       "name": "Daily Paper",
@@ -1935,10 +1935,10 @@
     {
       "name": "Drôle de Monsieur",
       "status": "ok",
-      "products": 11,
+      "products": 10,
       "pages": 19,
       "reason": "",
-      "checkedAt": "2026-12-15T03:43:54.616Z"
+      "checkedAt": "2026-12-19T13:18:02.959Z"
     },
     {
       "name": "Études Studio",
@@ -1946,7 +1946,7 @@
       "products": 0,
       "pages": 19,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-15T03:43:54.616Z"
+      "checkedAt": "2026-12-19T13:18:02.959Z"
     },
     {
       "name": "OAS",
@@ -1954,7 +1954,7 @@
       "products": 0,
       "pages": 19,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-15T03:43:54.616Z"
+      "checkedAt": "2026-12-19T13:18:02.959Z"
     },
     {
       "name": "Marni",
@@ -1962,7 +1962,7 @@
       "products": 0,
       "pages": 0,
       "reason": "robots.txt inaccessible ou accès refusé",
-      "checkedAt": "2026-12-16T02:59:40.520Z"
+      "checkedAt": "2026-12-19T13:18:02.959Z"
     },
     {
       "name": "Martine Rose",
@@ -1978,7 +1978,7 @@
       "products": 0,
       "pages": 19,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-16T02:59:40.520Z"
+      "checkedAt": "2026-12-19T13:18:02.959Z"
     },
     {
       "name": "JW Anderson",
@@ -2085,8 +2085,8 @@
     "Les prix et stocks sont datés ; vérification finale sur la boutique avant achat.",
     "Les notes produit ne sont jamais présentées comme une note de fiabilité du marchand."
   ],
-  "priorityCursor": 31,
-  "regularCursor": 124,
+  "priorityCursor": 43,
+  "regularCursor": 148,
   "directoryCount": 255,
   "nextBatchSize": 36,
   "pageSize": 120,
