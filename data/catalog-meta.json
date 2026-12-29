@@ -2,23 +2,21 @@
   "schemaVersion": 3,
   "provider": "Pages produits publiques autorisées (Schema.org / Open Graph)",
   "status": "partial",
-  "syncedAt": "2026-12-28T17:54:24.374Z",
-  "productCount": 596,
-  "liveProductCount": 201,
-  "publicProductCount": 201,
+  "syncedAt": "2026-12-29T15:50:12.302Z",
+  "productCount": 597,
+  "liveProductCount": 197,
+  "publicProductCount": 197,
   "curatedProductCount": 16,
-  "staleProductCount": 379,
+  "staleProductCount": 384,
   "sourceCount": 21,
   "attemptedSourceCount": 255,
   "scannedSourceCount": 36,
-  "pagesChecked": 405,
+  "pagesChecked": 261,
   "sources": [
     "A Kind of Guise",
     "Armor Lux",
     "Asket",
     "Asphalte",
-    "Beige Habilleur",
-    "Care of Carl",
     "Carhartt WIP",
     "Courir",
     "Drôle de Monsieur",
@@ -30,6 +28,7 @@
     "Lothaire",
     "NN07",
     "Officine Générale",
+    "Patta",
     "Samsøe Samsøe",
     "Slam Jam",
     "Valentino"
@@ -169,7 +168,7 @@
       "products": 0,
       "pages": 0,
       "reason": "robots.txt inaccessible ou accès refusé",
-      "checkedAt": "2026-12-25T14:52:04.511Z"
+      "checkedAt": "2026-12-29T15:50:12.302Z"
     },
     {
       "name": "Puma",
@@ -177,7 +176,7 @@
       "products": 0,
       "pages": 3,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-25T14:52:04.511Z"
+      "checkedAt": "2026-12-29T15:50:12.302Z"
     },
     {
       "name": "adidas",
@@ -185,7 +184,7 @@
       "products": 0,
       "pages": 0,
       "reason": "robots.txt inaccessible ou accès refusé",
-      "checkedAt": "2026-12-24T14:54:40.636Z"
+      "checkedAt": "2026-12-29T15:50:12.302Z"
     },
     {
       "name": "Converse",
@@ -193,7 +192,7 @@
       "products": 0,
       "pages": 0,
       "reason": "robots.txt inaccessible ou accès refusé",
-      "checkedAt": "2026-12-25T14:52:04.511Z"
+      "checkedAt": "2026-12-29T15:50:12.302Z"
     },
     {
       "name": "ARKET",
@@ -225,7 +224,7 @@
       "products": 0,
       "pages": 19,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-24T14:54:40.636Z"
+      "checkedAt": "2026-12-29T15:50:12.302Z"
     },
     {
       "name": "Undiz",
@@ -246,10 +245,10 @@
     {
       "name": "Courir",
       "status": "ok",
-      "products": 13,
-      "pages": 14,
+      "products": 18,
+      "pages": 19,
       "reason": "",
-      "checkedAt": "2026-12-25T14:52:04.511Z"
+      "checkedAt": "2026-12-29T15:50:12.302Z"
     },
     {
       "name": "Calvin Klein",
@@ -361,7 +360,7 @@
       "products": 0,
       "pages": 0,
       "reason": "robots.txt inaccessible ou accès refusé",
-      "checkedAt": "2026-12-21T16:55:48.474Z"
+      "checkedAt": "2026-12-29T15:50:12.302Z"
     },
     {
       "name": "ABOUT YOU",
@@ -393,7 +392,7 @@
       "products": 0,
       "pages": 19,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-24T14:54:40.636Z"
+      "checkedAt": "2026-12-29T15:50:12.302Z"
     },
     {
       "name": "Mango Man",
@@ -745,7 +744,7 @@
       "products": 0,
       "pages": 0,
       "reason": "robots.txt inaccessible ou accès refusé",
-      "checkedAt": "2026-12-24T14:54:40.636Z"
+      "checkedAt": "2026-12-29T15:50:12.302Z"
     },
     {
       "name": "AMI Paris",
@@ -1409,7 +1408,7 @@
       "products": 0,
       "pages": 1,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-20T13:26:17.660Z"
+      "checkedAt": "2026-12-29T15:50:12.302Z"
     },
     {
       "name": "Depop",
@@ -1417,7 +1416,7 @@
       "products": 0,
       "pages": 0,
       "reason": "robots.txt inaccessible ou accès refusé",
-      "checkedAt": "2026-12-21T16:55:48.474Z"
+      "checkedAt": "2026-12-29T15:50:12.302Z"
     },
     {
       "name": "Grailed",
@@ -1425,7 +1424,7 @@
       "products": 0,
       "pages": 0,
       "reason": "robots.txt inaccessible ou accès refusé",
-      "checkedAt": "2026-12-21T16:55:48.474Z"
+      "checkedAt": "2026-12-29T15:50:12.302Z"
     },
     {
       "name": "StockX",
@@ -1433,7 +1432,7 @@
       "products": 0,
       "pages": 0,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-21T16:55:48.474Z"
+      "checkedAt": "2026-12-29T15:50:12.302Z"
     },
     {
       "name": "GOAT",
@@ -1441,7 +1440,7 @@
       "products": 0,
       "pages": 0,
       "reason": "robots.txt inaccessible ou accès refusé",
-      "checkedAt": "2026-12-21T16:55:48.474Z"
+      "checkedAt": "2026-12-29T15:50:12.302Z"
     },
     {
       "name": "Kith",
@@ -1457,7 +1456,7 @@
       "products": 0,
       "pages": 0,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-21T16:55:48.474Z"
+      "checkedAt": "2026-12-29T15:50:12.302Z"
     },
     {
       "name": "Represent",
@@ -1473,7 +1472,7 @@
       "products": 0,
       "pages": 1,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-21T16:55:48.474Z"
+      "checkedAt": "2026-12-29T15:50:12.302Z"
     },
     {
       "name": "AJIO",
@@ -1481,7 +1480,7 @@
       "products": 0,
       "pages": 0,
       "reason": "robots.txt inaccessible ou accès refusé",
-      "checkedAt": "2026-12-21T16:55:48.474Z"
+      "checkedAt": "2026-12-29T15:50:12.302Z"
     },
     {
       "name": "eBay",
@@ -1489,7 +1488,7 @@
       "products": 0,
       "pages": 0,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-21T16:55:48.474Z"
+      "checkedAt": "2026-12-29T15:50:12.302Z"
     },
     {
       "name": "Vinted",
@@ -1497,7 +1496,7 @@
       "products": 0,
       "pages": 19,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-21T16:55:48.474Z"
+      "checkedAt": "2026-12-29T15:50:12.302Z"
     },
     {
       "name": "Tata CLiQ Fashion",
@@ -1505,7 +1504,7 @@
       "products": 0,
       "pages": 1,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-21T16:55:48.474Z"
+      "checkedAt": "2026-12-29T15:50:12.302Z"
     },
     {
       "name": "Reserva",
@@ -1513,7 +1512,7 @@
       "products": 0,
       "pages": 0,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-21T16:55:48.474Z"
+      "checkedAt": "2026-12-29T15:50:12.302Z"
     },
     {
       "name": "Hering",
@@ -1521,7 +1520,7 @@
       "products": 0,
       "pages": 2,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-21T16:55:48.474Z"
+      "checkedAt": "2026-12-29T15:50:12.302Z"
     },
     {
       "name": "Osklen",
@@ -1529,7 +1528,7 @@
       "products": 0,
       "pages": 2,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-21T16:55:48.474Z"
+      "checkedAt": "2026-12-29T15:50:12.302Z"
     },
     {
       "name": "El Palacio de Hierro",
@@ -1545,7 +1544,7 @@
       "products": 0,
       "pages": 16,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-21T16:55:48.474Z"
+      "checkedAt": "2026-12-29T15:50:12.302Z"
     },
     {
       "name": "Ripley",
@@ -1583,9 +1582,9 @@
       "name": "Liverpool",
       "status": "no-structured-products",
       "products": 0,
-      "pages": 5,
+      "pages": 4,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-21T16:55:48.474Z"
+      "checkedAt": "2026-12-29T15:50:12.302Z"
     },
     {
       "name": "Academy Brand",
@@ -1601,7 +1600,7 @@
       "products": 0,
       "pages": 19,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-21T16:55:48.474Z"
+      "checkedAt": "2026-12-29T15:50:12.302Z"
     },
     {
       "name": "David Jones",
@@ -1881,7 +1880,7 @@
       "products": 0,
       "pages": 0,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-20T13:26:17.660Z"
+      "checkedAt": "2026-12-29T15:50:12.302Z"
     },
     {
       "name": "Manastash",
@@ -1889,7 +1888,7 @@
       "products": 0,
       "pages": 3,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-20T13:26:17.660Z"
+      "checkedAt": "2026-12-29T15:50:12.302Z"
     },
     {
       "name": "Patta",
@@ -1897,7 +1896,7 @@
       "products": 8,
       "pages": 19,
       "reason": "",
-      "checkedAt": "2026-12-20T13:26:17.660Z"
+      "checkedAt": "2026-12-29T15:50:12.302Z"
     },
     {
       "name": "Arte Antwerp",
@@ -1905,7 +1904,7 @@
       "products": 0,
       "pages": 19,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-20T13:26:17.660Z"
+      "checkedAt": "2026-12-29T15:50:12.302Z"
     },
     {
       "name": "LYNDI",
@@ -1961,7 +1960,7 @@
       "products": 0,
       "pages": 0,
       "reason": "robots.txt inaccessible ou accès refusé",
-      "checkedAt": "2026-12-24T14:54:40.636Z"
+      "checkedAt": "2026-12-29T15:50:12.302Z"
     },
     {
       "name": "Martine Rose",
@@ -1969,7 +1968,7 @@
       "products": 0,
       "pages": 19,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-24T14:54:40.636Z"
+      "checkedAt": "2026-12-29T15:50:12.302Z"
     },
     {
       "name": "Casablanca",
@@ -1977,7 +1976,7 @@
       "products": 0,
       "pages": 19,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-24T14:54:40.636Z"
+      "checkedAt": "2026-12-29T15:50:12.302Z"
     },
     {
       "name": "JW Anderson",
@@ -1985,7 +1984,7 @@
       "products": 0,
       "pages": 19,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-24T14:54:40.636Z"
+      "checkedAt": "2026-12-29T15:50:12.302Z"
     },
     {
       "name": "Dime",
@@ -1993,7 +1992,7 @@
       "products": 0,
       "pages": 19,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-20T13:26:17.660Z"
+      "checkedAt": "2026-12-29T15:50:12.302Z"
     },
     {
       "name": "Golf Wang",
@@ -2001,7 +2000,7 @@
       "products": 0,
       "pages": 19,
       "reason": "Aucune fiche produit publique exploitable.",
-      "checkedAt": "2026-12-20T13:26:17.660Z"
+      "checkedAt": "2026-12-29T15:50:12.302Z"
     },
     {
       "name": "Brain Dead",
@@ -2084,8 +2083,8 @@
     "Les prix et stocks sont datés ; vérification finale sur la boutique avant achat.",
     "Les notes produit ne sont jamais présentées comme une note de fiabilité du marchand."
   ],
-  "priorityCursor": 39,
-  "regularCursor": 165,
+  "priorityCursor": 51,
+  "regularCursor": 189,
   "directoryCount": 255,
   "nextBatchSize": 36,
   "pageSize": 120,
